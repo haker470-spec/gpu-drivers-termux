@@ -1,0 +1,23 @@
+[
+  {
+    "name": "zenithblue-oss-Mesa-PanVK-panvk-kbase-v26.3.1",
+    "type": "mali",
+    "verName": "26.3.1",
+    "verCode": "vulkan",
+    "remoteUrl": "https://raw.githubusercontent.com/haker470-spec/gpu-drivers-termux/main/zenithblue-oss-Mesa-PanVK-panvk-kbase-v26.3.1.deb"
+  },
+  {
+    "name": "turnip-mesa-freedreno_26.3.0",
+    "type": "adreno",
+    "verName": "26.3.0",
+    "verCode": "vulkan",
+    "remoteUrl": "https://raw.githubusercontent.com/haker470-spec/gpu-drivers-termux/main/turnip-mesa-freedreno_26.3.0.deb"
+  },
+  {
+    "name": "PanVK-kbase-27.0.0-termux-desktop",
+    "type": "mali",
+    "verName": "27.0.0",
+    "verCode": "vulkan",
+    "remoteUrl": "https://raw.githubusercontent.com/haker470-spec/gpu-drivers-termux/main/PanVK-kbase-27.0.0-termux-desktop.deb"
+  }
+]
